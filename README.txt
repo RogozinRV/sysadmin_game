@@ -5,6 +5,7 @@ SYSADMIN SIMULATOR: 5/2 EDITION
 
   Готовый_билд\   — игра для Windows, запускать сразу
       SysadminSimulator.exe   один файл, 22 МБ, установка и Python не нужны
+      SysadminSimulator один файл под линукс, установка и Python не нужны
       КАК_ЗАПУСТИТЬ.txt       запуск, сейвы, предупреждение SmartScreen, клавиши
 
   Исходники\      — всё, из чего собран билд
